@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Sitio web oficial de Dev Evolution, soluciones digitales para empresas."
+    />
+    <title>Dev Evolution | Soluciones Digitales</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#inicio" class="brand" aria-label="Inicio Dev Evolution">
+          <img src="assets/images/logo.svg" alt="Logo Dev Evolution" class="brand-logo" />
+          <span class="brand-name">Dev Evolution</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+          aria-controls="main-nav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav id="main-nav" class="main-nav" aria-label="Menu principal">
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="inicio" class="hero section">
+        <div class="container">
+          <p class="kicker">Soluciones web para empresas</p>
+          <h1>Impulsamos tu presencia digital con un enfoque profesional</h1>
+          <p class="lead">
+            Creamos experiencias web estaticas con alto estandar visual, rendimiento optimizado y mantenimiento
+            sencillo.
+          </p>
+          <a class="btn-primary" href="#contacto">Solicitar informacion</a>
+        </div>
+      </section>
+
+      <section id="servicios" class="section">
+        <div class="container">
+          <h2>Servicios</h2>
+          <div class="cards">
+            <article class="card">
+              <h3>Desarrollo Web</h3>
+              <p>Sitios corporativos estaticos con estructura clara y carga rapida.</p>
+            </article>
+            <article class="card">
+              <h3>Diseno UI</h3>
+              <p>Interfaces limpias y formales alineadas con la identidad de tu empresa.</p>
+            </article>
+            <article class="card">
+              <h3>Optimizacion</h3>
+              <p>Buenas practicas en SEO tecnico, accesibilidad y rendimiento.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="nosotros" class="section section-alt">
+        <div class="container">
+          <h2>Sobre Nosotros</h2>
+          <p>
+            En Dev Evolution combinamos tecnologia y estrategia para construir soluciones digitales enfocadas en
+            resultados reales para tu negocio.
+          </p>
+        </div>
+      </section>
+
+      <section id="contacto" class="section">
+        <div class="container contact-box">
+          <h2>Contacto</h2>
+          <p>Escribenos para comenzar tu proximo proyecto web.</p>
+          <a class="btn-secondary" href="mailto:contacto@devevolution.com">contacto@devevolution.com</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="current-year"></span> Dev Evolution. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+  </body>
+</html>
+
